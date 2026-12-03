@@ -8,8 +8,6 @@ class Solution:
             while stack and num > stack[-1]:
                 next_great[stack.pop()] = num
             stack.append(num)
-            if num <= stack[-1]:
-                stack.append(num)
         for i, num1 in enumerate(nums1):
             ans[i] = next_great.get(num1, -1)
         return ans
