@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Balabrahmam07/LeetCode/tree/master/0001-two-sum) |
+| [0031-next-permutation](https://github.com/Balabrahmam07/LeetCode/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/Balabrahmam07/LeetCode/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/Balabrahmam07/LeetCode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Balabrahmam07/LeetCode/tree/master/0053-maximum-subarray) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/Balabrahmam07/LeetCode/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/Balabrahmam07/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Balabrahmam07/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Balabrahmam07/LeetCode/tree/master/0125-valid-palindrome) |
