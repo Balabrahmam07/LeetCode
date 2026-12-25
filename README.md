@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Balabrahmam07/LeetCode/tree/master/0069-sqrtx) |
+| [0319-bulb-switcher](https://github.com/Balabrahmam07/LeetCode/tree/master/0319-bulb-switcher) |
 | [0877-stone-game](https://github.com/Balabrahmam07/LeetCode/tree/master/0877-stone-game) |
 | [3536-maximum-product-of-two-digits](https://github.com/Balabrahmam07/LeetCode/tree/master/3536-maximum-product-of-two-digits) |
 ## Interactive
@@ -268,4 +269,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Balabrahmam07/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Balabrahmam07/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Balabrahmam07/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Balabrahmam07/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
